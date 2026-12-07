@@ -24,6 +24,8 @@ Local file — contains study access codes; excluded from Git.
 | P18 | AI | [Open activity](https://cs-411-gradient-descent-lab.onrender.com/?condition=ai&pid=P18&token=7d6fbbe9e90533c7ff203f9448606b9e5fde9c2361c4eb65) | |
 | P19 | AI | [Open activity](https://cs-411-gradient-descent-lab.onrender.com/?condition=ai&pid=P19&token=7d6fbbe9e90533c7ff203f9448606b9e5fde9c2361c4eb65) | |
 | P20 | AI | [Open activity](https://cs-411-gradient-descent-lab.onrender.com/?condition=ai&pid=P20&token=7d6fbbe9e90533c7ff203f9448606b9e5fde9c2361c4eb65) | |
+| P21 | AI | [Open activity](https://cs-411-gradient-descent-lab.onrender.com/?condition=ai&pid=P21&token=7d6fbbe9e90533c7ff203f9448606b9e5fde9c2361c4eb65) | |
+| P22 | Control | [Open activity](https://cs-411-gradient-descent-lab.onrender.com/?condition=control&pid=P10) | |
 
 ## Participant background
 
@@ -60,7 +62,7 @@ Record self-reported information using participant IDs. Leave unknown fields bla
 | P19 |Yarden | | | | | | |
 | P20 |Pote pana | | | | | | |
 | P21 |G.D.|M|ETH IC BA|1|4|0|No|
-
+| P22 | | | | | | | |
 
 ## General notes
 
