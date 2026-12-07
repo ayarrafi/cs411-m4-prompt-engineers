@@ -39,7 +39,7 @@ Record self-reported information using participant IDs. Leave unknown fields bla
 
 | ID | Initials | Sex | Degree / field | Year / semester | Derivatives experience (0-5) | Gradient descent experience (0-5) | Completed (Yes/No) |
 |---|---|---|---|---|---|---|---|
-| P01 |P. K.|M|WORK|-|3|0|No|
+| P01 |P. K.|M|WORK|-|3|0|Yes|
 | P02 |B.|M|EPFL MATH MA|1|5|2|Yes|
 | P03 |N.C.|M|UNIL HEC MA|1|3|0|Yes|
 | P04 |A. D.|F|EPFL CE BA|3|5|?|Yes|
@@ -47,18 +47,18 @@ Record self-reported information using participant IDs. Leave unknown fields bla
 | P06 |C. B.|M|EPFL MICRO MA|2|5|3|Yes|
 | P07 |K.|?|?|?|?|?|Yes|
 | P08 |M. S.|M|EPFL SV BA|2|5|0|Yes|
-| P09 |A. U.|F|EPFL IC MA|2|5|3|No|
+| P09 |A. U.|F|EPFL IC MA|2|5|3|Yes|
 | P10 |J. I.|M|ETH AR MA|1|4|0|No|
 | P11 |M.Z.|M|UNIL HEC BA|3|4|0|Yes|
 | P12 |M.R.|M|EPFL CS BA|2|4|2|Yes|
 | P13 |J.M.|M|UNIL HEC BA|3|3|0|Yes|
 | P14 |R.S.|F|UNIL ESC BA|3|4|0|Yes|
-| P15 | | | | | | | |
-| P16 |S.O.|M|EPFL SV BA|1|4|0|No|
+| P15 |?|?|?|?|?|?|?|
+| P16 |S.O.|M|EPFL SV BA|1|4|0|Yes|
 | P17 | | | | | | | |
 | P18 | | | | | | | |
 | P19 | | | | | | | |
-| P20 |E. D.|M|UNIL HEC BA|1|1|0|Yes|
+| P20 | | | | | | | |
 
 
 ## General notes
