@@ -41,18 +41,18 @@ Record self-reported information using participant IDs. Leave unknown fields bla
 |---|---|---|---|---|---|---|---|
 | P01 |P. K.|M|WORK|-|3|0|No|
 | P02 |B.|M|EPFL MATH MA|1|5|2|Yes|
-| P03 |N.C.|M|UNIL HEC MA|1|3|0|No|
-| P04 |A. D.|F|EPFL CE BA|3|5|?|No|
-| P05 |F. P.|M|UNIL HEC BA|3|5|?|No|
-| P06 |C. B.|M|EPFL MICRO MA|2|5|3|No|
-| P07 |K.|?|?|?|?|?|No|
-| P08 |M. S.|M|EPFL SV BA|2|5|0|No|
-| P09 |J. I.|M|ETH AR MA|1|4|0|No|
-| P10 | | | | | | | |
+| P03 |N.C.|M|UNIL HEC MA|1|3|0|Yes|
+| P04 |A. D.|F|EPFL CE BA|3|5|?|Yes|
+| P05 |F. P.|M|UNIL HEC BA|3|5|?|Yes|
+| P06 |C. B.|M|EPFL MICRO MA|2|5|3|Yes|
+| P07 |K.|?|?|?|?|?|Yes|
+| P08 |M. S.|M|EPFL SV BA|2|5|0|Yes|
+| P09 | | | | | | | | WHO ?
+| P10 |J. I.|M|ETH AR MA|1|4|0|No|
 | P11 |M.Z.|M|UNIL HEC BA|3|4|0|Yes|
 | P12 |M.R.|M|EPFL CS BA|2|4|2|Yes|
-| P13 |J.M.|M|UNIL HEC BA|3|3|0|No|
-| P14 |R.S.|F|UNIL ESC BA|3|4|0|No|
+| P13 |J.M.|M|UNIL HEC BA|3|3|0|Yes|
+| P14 |R.S.|F|UNIL ESC BA|3|4|0|Yes|
 | P15 |L.P.|M|UNIL LAW PhD|1|3|0|No|
 | P16 |S.O.|M|EPFL SV BA|1|4|0|No|
 | P17 |A.B.|M|WORK|-|4|0|No|
