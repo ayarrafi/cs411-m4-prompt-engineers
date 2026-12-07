@@ -56,9 +56,9 @@ Record self-reported information using participant IDs. Leave unknown fields bla
 | P15 |?|?|?|?|?|?|?|
 | P16 |S.O.|M|EPFL SV BA|1|4|0|Yes|
 | P17 | | | | | | | |
-| P18 | | | | | | | |
-| P19 | | | | | | | |
-| P20 | | | | | | | |
+| P18 | Junior | | | | | | |
+| P19 |Yarden | | | | | | |
+| P20 |Pote pana | | | | | | |
 
 
 ## General notes
