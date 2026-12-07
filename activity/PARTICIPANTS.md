@@ -64,7 +64,3 @@ Record self-reported information using participant IDs. Leave unknown fields bla
 | P21 |G.D.|M|ETH IC BA|1|4|0|No|
 | P22 | | | | | | | |
 
-## General notes
-
-- Confirm the participant ID for M. S. (EPFL SV BA, year/semester 2, derivatives experience 4/5). This entry was also recorded as P01.
-- Confirm whether the results recorded under P09 belong to the participant listed for P09 above.
