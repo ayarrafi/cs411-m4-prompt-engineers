@@ -47,15 +47,15 @@ Record self-reported information using participant IDs. Leave unknown fields bla
 | P06 |C. B.|M|EPFL MICRO MA|2|5|3|Yes|
 | P07 |K.|?|?|?|?|?|Yes|
 | P08 |M. S.|M|EPFL SV BA|2|5|0|Yes|
-| P09 | | | | | | | | WHO ?
+| P09 |A. U.|F|EPFL IC MA|2|5|3|No|
 | P10 |J. I.|M|ETH AR MA|1|4|0|No|
 | P11 |M.Z.|M|UNIL HEC BA|3|4|0|Yes|
 | P12 |M.R.|M|EPFL CS BA|2|4|2|Yes|
 | P13 |J.M.|M|UNIL HEC BA|3|3|0|Yes|
 | P14 |R.S.|F|UNIL ESC BA|3|4|0|Yes|
-| P15 |L.P.|M|UNIL LAW PhD|1|3|0|No|
+| P15 | | | | | | | |
 | P16 |S.O.|M|EPFL SV BA|1|4|0|No|
-| P17 |A.B.|M|WORK|-|4|0|No|
+| P17 | | | | | | | |
 | P18 | | | | | | | |
 | P19 | | | | | | | |
 | P20 |E. D.|M|UNIL HEC BA|1|1|0|Yes|
@@ -64,3 +64,4 @@ Record self-reported information using participant IDs. Leave unknown fields bla
 ## General notes
 
 - Confirm the participant ID for M. S. (EPFL SV BA, year/semester 2, derivatives experience 4/5). This entry was also recorded as P01.
+- Confirm whether the results recorded under P09 belong to the participant listed for P09 above.
