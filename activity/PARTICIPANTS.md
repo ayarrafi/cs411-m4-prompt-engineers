@@ -25,8 +25,8 @@ Local file — contains study access codes; excluded from Git.
 | P19 | AI | [Open activity](https://cs-411-gradient-descent-lab.onrender.com/?condition=ai&pid=P19&token=7d6fbbe9e90533c7ff203f9448606b9e5fde9c2361c4eb65) | |
 | P20 | AI | [Open activity](https://cs-411-gradient-descent-lab.onrender.com/?condition=ai&pid=P20&token=7d6fbbe9e90533c7ff203f9448606b9e5fde9c2361c4eb65) | |
 | P21 | AI | [Open activity](https://cs-411-gradient-descent-lab.onrender.com/?condition=ai&pid=P21&token=7d6fbbe9e90533c7ff203f9448606b9e5fde9c2361c4eb65) | |
-| P22 | Control | [Open activity](https://cs-411-gradient-descent-lab.onrender.com/?condition=control&pid=P20) | |
-
+| P22 | Control | [Open activity](https://cs-411-gradient-descent-lab.onrender.com/?condition=control&pid=P22) | |
+| P23 | AI | [Open activity](https://cs-411-gradient-descent-lab.onrender.com/?condition=ai&pid=P23&token=7d6fbbe9e90533c7ff203f9448606b9e5fde9c2361c4eb65) | |
 ## Participant background
 
 Record self-reported information using participant IDs. Leave unknown fields blank; participants may prefer not to disclose sex.
@@ -62,5 +62,6 @@ Record self-reported information using participant IDs. Leave unknown fields bla
 | P19 |Yarden |M|EPFL PH BA|1|4|0|Yes|
 | P20 |P.P.|M|EPFL MECA MA|2|5|0|Yes|
 | P21 |G.D.|M|ETH IC BA|1|4|0|Yes|
-| P22 | | | | | | | |
+| P22 |M.S.|M|EPFL MICRO BA|1|5|0|Yes|
+| P23 |M.E.|M|EPFL PH BA|1|4|0|Yes|
 
