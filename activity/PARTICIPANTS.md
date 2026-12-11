@@ -58,9 +58,9 @@ Record self-reported information using participant IDs. Leave unknown fields bla
 | P15 |?|?|?|?|?|?|?|
 | P16 |S.O.|M|EPFL SV BA|1|4|0|Yes|
 | P17 |A.B.|M|Work|-|4|0|No|
-| P18 | Junior | | | | | | |
-| P19 |Yarden | | | | | | |
-| P20 |Pote pana | | | | | | |
-| P21 |G.D.|M|ETH IC BA|1|4|0|No|
+| P18 | | | | | | | |
+| P19 |Yarden |M|EPFL PH BA|1|4|0|Yes|
+| P20 |P.P.|M|EPFL MECA MA|2|5|0|Yes|
+| P21 |G.D.|M|ETH IC BA|1|4|0|Yes|
 | P22 | | | | | | | |
 
