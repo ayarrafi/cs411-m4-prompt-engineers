@@ -44,21 +44,19 @@ Record self-reported information using participant IDs. Leave unknown fields bla
 | P01 |P. K.|M|WORK|-|3|0|Yes|
 | P02 |B.|M|EPFL MATH MA|1|5|2|Yes|
 | P03 |N.C.|M|UNIL HEC MA|1|3|0|Yes|
-| P04 |A. D.|F|EPFL CE BA|3|5|?|Yes|
-| P05 |F. P.|M|UNIL HEC BA|3|5|?|Yes|
+| P04 |A. D.|F|EPFL CE BA|3|5|0|Yes|
+| P05 |F. P.|M|UNIL HEC BA|3|5|0|Yes|
 | P06 |C. B.|M|EPFL MICRO MA|2|5|3|Yes|
-| P07 |K.|?|?|?|?|?|Yes|
+| P07 |K.|F|EPFL IC BA|2|5|1|Yes|
 | P08 |M. S.|M|EPFL SV BA|2|5|0|Yes|
 | P09 |A. U.|F|EPFL IC MA|2|5|3|Yes|
-| P10 |J. I.|M|ETH AR MA|1|4|0|No|
+| P10 |J. I.|M|ETH AR MA|1|4|0|No| 
 | P11 |M.Z.|M|UNIL HEC BA|3|4|0|Yes|
 | P12 |M.R.|M|EPFL CS BA|2|4|2|Yes|
 | P13 |J.M.|M|UNIL HEC BA|3|3|0|Yes|
 | P14 |R.S.|F|UNIL ESC BA|3|4|0|Yes|
-| P15 |?|?|?|?|?|?|?|
 | P16 |S.O.|M|EPFL SV BA|1|4|0|Yes|
-| P17 |A.B.|M|Work|-|4|0|No|
-| P18 | | | | | | | |
+| P17 |A.B.|M|Work|-|4|0|Yes|
 | P19 |Yarden |M|EPFL PH BA|1|4|0|Yes|
 | P20 |P.P.|M|EPFL MECA MA|2|5|0|Yes|
 | P21 |G.D.|M|ETH IC BA|1|4|0|Yes|
