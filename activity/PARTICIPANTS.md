@@ -47,7 +47,7 @@ Record self-reported information using participant IDs. Leave unknown fields bla
 | P04 |A. D.|F|EPFL CE BA|3|5|0|Yes|
 | P05 |F. P.|M|UNIL HEC BA|3|5|0|Yes|
 | P06 |C. B.|M|EPFL MICRO MA|2|5|3|Yes|
-| P07 |K.|F|EPFL IC BA|2|5|1|Yes|
+| P07 |K.|F|EPFL IC BA|2|5|0|Yes|
 | P08 |M. S.|M|EPFL SV BA|2|5|0|Yes|
 | P09 |A. U.|F|EPFL IC MA|2|5|3|Yes|
 | P10 |J. I.|M|ETH AR MA|1|4|0|No| 
